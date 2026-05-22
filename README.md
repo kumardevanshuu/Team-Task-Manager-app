@@ -100,7 +100,7 @@ USERS (Admin only)
 
 PROJECT STRUCTURE
 
-taskflow/
+team task manager/
   server/
     index.js
     db/database.js
